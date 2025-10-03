@@ -1,0 +1,7 @@
+C:\BASE\KOSTENKO_zachet\WinFormsApp1\WinFormsApp1\obj\Debug\net8.0-windows\WinFormsApp1.csproj.AssemblyReference.cache
+C:\BASE\KOSTENKO_zachet\WinFormsApp1\WinFormsApp1\obj\Debug\net8.0-windows\ToolRentalView.MainForm.resources
+C:\BASE\KOSTENKO_zachet\WinFormsApp1\WinFormsApp1\obj\Debug\net8.0-windows\WinFormsApp1.csproj.GenerateResource.cache
+C:\BASE\KOSTENKO_zachet\WinFormsApp1\WinFormsApp1\obj\Debug\net8.0-windows\WinFormsApp1.GeneratedMSBuildEditorConfig.editorconfig
+C:\BASE\KOSTENKO_zachet\WinFormsApp1\WinFormsApp1\obj\Debug\net8.0-windows\WinFormsApp1.AssemblyInfoInputs.cache
+C:\BASE\KOSTENKO_zachet\WinFormsApp1\WinFormsApp1\obj\Debug\net8.0-windows\WinFormsApp1.AssemblyInfo.cs
+C:\BASE\KOSTENKO_zachet\WinFormsApp1\WinFormsApp1\obj\Debug\net8.0-windows\WinFormsApp1.csproj.CoreCompileInputs.cache

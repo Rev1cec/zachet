@@ -1,0 +1,92 @@
+object Form1: TForm1
+  Left = 758
+  Height = 240
+  Top = 320
+  Width = 320
+  Caption = 'Form1'
+  ClientHeight = 240
+  ClientWidth = 320
+  DesignTimePPI = 120
+  LCLVersion = '4.2.0.0'
+  OnCreate = FormCreate
+  object Notebook1: TNotebook
+    Left = 16
+    Height = 63
+    Top = 88
+    Width = 94
+    TabOrder = 0
+  end
+  object DBGrid1: TDBGrid
+    Left = 328
+    Height = 125
+    Top = 264
+    Width = 250
+    Color = clWindow
+    Columns = <>
+    DataSource = DataSource1
+    TabOrder = 1
+  end
+  object DBGrid2: TDBGrid
+    Left = 24
+    Height = 125
+    Top = 232
+    Width = 250
+    Color = clWindow
+    Columns = <>
+    DataSource = DataSource2
+    TabOrder = 2
+  end
+  object DBGrid3: TDBGrid
+    Left = 160
+    Height = 125
+    Top = 88
+    Width = 250
+    Color = clWindow
+    Columns = <>
+    DataSource = DataSource3
+    TabOrder = 3
+  end
+  object ZConnection1: TZConnection
+    ControlsCodePage = cCP_UTF8
+    DisableSavepoints = False
+    HostName = 'localhost'
+    Port = 0
+    Database = 'C:\BASE\KOSTENKO_zachet\KOSTENKO_ZACH.FDB'
+    Password = 'admin1234'
+    Left = 88
+    Top = 10
+  end
+  object ZQuery1: TZQuery
+    Connection = ZConnection1
+    Params = <>
+    DataSource = DataSource1
+    Left = 136
+    Top = 10
+  end
+  object ZQuery2: TZQuery
+    Connection = ZConnection1
+    Params = <>
+    DataSource = DataSource2
+    Left = 192
+    Top = 10
+  end
+  object ZQuery3: TZQuery
+    Connection = ZConnection1
+    Params = <>
+    DataSource = DataSource3
+    Left = 256
+    Top = 10
+  end
+  object DataSource1: TDataSource
+    Left = 320
+    Top = 16
+  end
+  object DataSource2: TDataSource
+    Left = 24
+    Top = 16
+  end
+  object DataSource3: TDataSource
+    Left = 368
+    Top = 16
+  end
+end
